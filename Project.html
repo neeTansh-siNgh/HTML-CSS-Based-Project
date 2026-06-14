@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A comprehensive HTML example using all HTML elements">
+    <meta name="author" content="Your Name">
+    <title>Complete HTML Elements Example</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER SECTION -->
+    <header>
+        <h1>Complete HTML Elements Reference</h1>
+        <p>A demonstration of all common HTML elements</p>
+    </header>
+
+    <!-- NAVIGATION SECTION -->
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#content">Content</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <!-- SECTION 1: HEADING ELEMENTS -->
+        <section id="headings">
+            <h2>Heading Elements</h2>
+            <h1>This is Heading 1 (h1)</h1>
+            <h2>This is Heading 2 (h2)</h2>
+            <h3>This is Heading 3 (h3)</h3>
+            <h4>This is Heading 4 (h4)</h4>
+            <h5>This is Heading 5 (h5)</h5>
+            <h6>This is Heading 6 (h6)</h6>
+        </section>
+
+        <!-- SECTION 2: TEXT FORMATTING -->
+        <section id="text-formatting">
+            <h2>Text Formatting Elements</h2>
+            <p>This is a simple paragraph <span>(span element)</span>.</p>
+            <p><strong>Strong text</strong> - Important content (strong tag)</p>
+            <p><b>Bold text</b> - Bold styling (b tag)</p>
+            <p><em>Emphasized text</em> - Emphasized content (em tag)</p>
+            <p><i>Italic text</i> - Italic styling (i tag)</p>
+            <p><mark>Highlighted text</mark> - Marked/highlighted content (mark tag)</p>
+            <p><small>Small text</small> - Smaller font size (small tag)</p>
+            <p><del>Deleted text</del> - Struck through (del tag)</p>
+            <p><ins>Inserted text</ins> - Underlined text (ins tag)</p>
+            <p>Text with <sub>subscript</sub> and <sup>superscript</sup></p>
+            <p><code>This is inline code</code> - Code snippet</p>
+            <p><abbr title="HyperText Markup Language">HTML</abbr> - Abbreviation</p>
+            <p><cite>This is a citation</cite> - Citation element</p>
+        </section>
+
+        <!-- SECTION 3: BLOCKQUOTE -->
+        <section id="blockquote">
+            <h2>Blockquote Element</h2>
+            <blockquote>
+                "The only way to do great work is to love what you do." - Steve Jobs
+            </blockquote>
+        </section>
+
+        <!-- SECTION 4: PREFORMATTED TEXT -->
+        <section id="preformatted">
+            <h2>Preformatted Text</h2>
+            <pre>
+var greeting = "Hello, World!";
+console.log(greeting);
+// Output: Hello, World!
+            </pre>
+        </section>
+
+        <!-- SECTION 5: LISTS -->
+        <section id="lists">
+            <h2>List Elements</h2>
+
+            <h3>Unordered List (ul)</h3>
+            <ul>
+                <li>First item</li>
+                <li>Second item</li>
+                <li>Third item
+                    <ul>
+                        <li>Nested item 1</li>
+                        <li>Nested item 2</li>
+                    </ul>
+                </li>
+            </ul>
+
+            <h3>Ordered List (ol)</h3>
+            <ol>
+                <li>First step</li>
+                <li>Second step</li>
+                <li>Third step
+                    <ol>
+                        <li>Sub-step 1</li>
+                        <li>Sub-step 2</li>
+                    </ol>
+                </li>
+            </ol>
+
+            <h3>Description List (dl)</h3>
+            <dl>
+                <dt>HTML</dt>
+                <dd>HyperText Markup Language - A markup language for web pages</dd>
+                <dt>CSS</dt>
+                <dd>Cascading Style Sheets - Styling language for web pages</dd>
+                <dt>JavaScript</dt>
+                <dd>Programming language for interactive web pages</dd>
+            </dl>
+        </section>
+
+        <!-- SECTION 6: LINKS AND IMAGES -->
+        <section id="media">
+            <h2>Links and Images</h2>
+
+            <h3>Anchor Links (a)</h3>
+            <p>
+                <a href="https://www.example.com" target="_blank">Visit Example (opens in new tab)</a>
+            </p>
+            <p>
+                <a href="mailto:example@email.com">Send Email</a>
+            </p>
+            <p>
+                <a href="tel:+1234567890">Call Phone Number</a>
+            </p>
+
+            <h3>Image (img)</h3>
+            <img src="https://via.placeholder.com/200x150" alt="Placeholder Image" title="Sample Image">
+
+            <h3>Figure and Figcaption</h3>
+            <figure>
+                <img src="https://via.placeholder.com/300x200" alt="Sample figure image">
+                <figcaption>Figure 1: This is a figure caption explaining the image</figcaption>
+            </figure>
+        </section>
+
+        <!-- SECTION 7: TABLE -->
+        <section id="tables">
+            <h2>Table Element</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Age</th>
+                        <th>City</th>
+                        <th>Profession</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>John Doe</td>
+                        <td>28</td>
+                        <td>New York</td>
+                        <td>Developer</td>
+                    </tr>
+                    <tr>
+                        <td>Jane Smith</td>
+                        <td>32</td>
+                        <td>Los Angeles</td>
+                        <td>Designer</td>
+                    </tr>
+                    <tr>
+                        <td>Bob Johnson</td>
+                        <td>45</td>
+                        <td>Chicago</td>
+                        <td>Manager</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="4">Total records: 3</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+
+        <!-- SECTION 8: FORMS -->
+        <section id="forms">
+            <h2>Form Elements</h2>
+            <form>
+                <fieldset>
+                    <legend>Personal Information</legend>
+
+                    <label for="fname">First Name:</label>
+                    <input type="text" id="fname" name="fname" placeholder="Enter first name">
+
+                    <label for="lname">Last Name:</label>
+                    <input type="text" id="lname" name="lname" placeholder="Enter last name">
+
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" placeholder="Enter email">
+
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" name="password" placeholder="Enter password">
+
+                    <label for="age">Age:</label>
+                    <input type="number" id="age" name="age" min="1" max="120">
+
+                    <label for="dob">Date of Birth:</label>
+                    <input type="date" id="dob" name="dob">
+
+                    <label for="time">Preferred Time:</label>
+                    <input type="time" id="time" name="time">
+
+                    <label for="color">Favorite Color:</label>
+                    <input type="color" id="color" name="color">
+
+                    <label for="range">Satisfaction Level:</label>
+                    <input type="range" id="range" name="range" min="1" max="10">
+                </fieldset>
+
+                <fieldset>
+                    <legend>Preferences</legend>
+
+                    <label for="country">Country:</label>
+                    <select id="country" name="country">
+                        <option value="">Select a country</option>
+                        <option value="usa">United States</option>
+                        <option value="uk">United Kingdom</option>
+                        <option value="canada">Canada</option>
+                        <option value="australia">Australia</option>
+                    </select>
+
+                    <label>Gender:</label>
+                    <input type="radio" id="male" name="gender" value="male">
+                    <label for="male">Male</label>
+                    <input type="radio" id="female" name="gender" value="female">
+                    <label for="female">Female</label>
+                    <input type="radio" id="other" name="gender" value="other">
+                    <label for="other">Other</label>
+
+                    <label>Interests:</label>
+                    <input type="checkbox" id="sports" name="interests" value="sports">
+                    <label for="sports">Sports</label>
+                    <input type="checkbox" id="music" name="interests" value="music">
+                    <label for="music">Music</label>
+                    <input type="checkbox" id="reading" name="interests" value="reading">
+                    <label for="reading">Reading</label>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Additional Information</legend>
+
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Enter your message here"></textarea>
+
+                    <label for="file">Upload File:</label>
+                    <input type="file" id="file" name="file">
+
+                    <input type="hidden" name="hidden_field" value="hidden_value">
+
+                    <button type="submit">Submit</button>
+                    <button type="reset">Reset</button>
+                </fieldset>
+            </form>
+        </section>
+
+        <!-- SECTION 9: SEMANTIC ELEMENTS -->
+        <section id="semantic">
+            <h2>Semantic Elements</h2>
+            <article>
+                <h3>Article Element</h3>
+                <p>This is an article element containing independent content that could be distributed independently, such as a blog post, news article, or forum post.</p>
+            </article>
+
+            <aside>
+                <h3>Aside Element</h3>
+                <p>This is an aside element, typically used for sidebars or content that is indirectly related to the main content.</p>
+            </aside>
+        </section>
+
+        <!-- SECTION 10: HORIZONTAL RULE -->
+        <section id="misc">
+            <h2>Miscellaneous Elements</h2>
+            <hr>
+            <p>The horizontal rule (hr) element above separates content.</p>
+
+            <h3>Line Break (br)</h3>
+            <p>This is line 1<br>This is line 2<br>This is line 3</p>
+
+            <h3>Address Element (address)</h3>
+            <address>
+                Written by John Doe<br>
+                Email: <a href="mailto:john@example.com">john@example.com</a><br>
+                Phone: <a href="tel:+1234567890">+1 (234) 567-8900</a><br>
+                Visit us at:<br>
+                123 Main Street<br>
+                New York, NY 10001
+            </address>
+        </section>
+
+    </main>
+
+    <!-- ASIDE (Sidebar) -->
+    <aside>
+        <h2>Quick Links</h2>
+        <ul>
+            <li><a href="#headings">Headings</a></li>
+            <li><a href="#text-formatting">Text Formatting</a></li>
+            <li><a href="#lists">Lists</a></li>
+            <li><a href="#tables">Tables</a></li>
+            <li><a href="#forms">Forms</a></li>
+            <li><a href="#semantic">Semantic</a></li>
+        </ul>
+    </aside>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 HTML Elements Reference. All rights reserved.</p>
+        <p>
+            <small>Last updated: <time datetime="2026-06-14">June 14, 2026</time></small>
+        </p>
+    </footer>
+
+</body>
+</html>
